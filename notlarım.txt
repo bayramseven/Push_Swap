@@ -16,3 +16,27 @@ https://www.bigocheatsheet.com/
 
 sort algoritmaya bakarken faydalan bundan : 
 https://www.programiz.com/dsa/sorting-algorithm
+
+
+
+aşama 3 için notlarım : 
+
+düznesizlşik puanı hesaplamak için her elemanı kendisinden sonra gelen tüm elemanlarla kıyaslaman lazım. 
+
+Kritik Bilgi: i < j iken eğer a[i] > a[j] ise bu bir "düzensizlik" (inversion) örneğidir. --> barsanın notu
+
+düzensizlik 0 ile 1 arasında bir değer olacağı için sonucu float yada doubleye dönüştür. int i cast etmezsem sonuç hep 0 çıkar.
+
+ikili karşılatırma sayısını hesaplama için n*(n - 1) / 2 formülünü bil.
+
+double kullanıcam
+2 tane sayacım olsun
+
+stderroru --bench modu için hata çıkışına yolla .write 2 ile 
+
+dizideki her sayıyı kendisinden sonra gelen tüm sayılarla kıyasla. eğer soldaki sağdakinden büyükse hata puanını arttır.
+
+toplam hata sayısını dizideki yapılabilecek maksimum karşılaştırma sayısına bölerek virgüllü  sayı bul. 
+bu puana bakarak sort simple -medium-complex fonklarından birini çağırsın. 
+
+

@@ -6,7 +6,7 @@
 /*   By: bayseven <bayseven@student.42istanbul.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/23 13:35:05 by bayram-seve       #+#    #+#             */
-/*   Updated: 2026/04/04 16:49:28 by bayseven         ###   ########.fr       */
+/*   Updated: 2026/04/04 18:47:43 by bayseven         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,7 +53,7 @@ void    check_duplicates(t_stacks *stacks)
         j = i + 1;
         while (j < stacks->size_a)
         {
-            if (stacks->a[i] == stacks->a[j])
+            if (stacks->stack_a[i] == stacks->stack_a[j])
                 error_exit(stacks); 
             j++;
         }
@@ -93,14 +93,14 @@ void    parse_args(int argc, char **argv, t_stacks *stacks)
     stacks->size_a = i;
     stacks->size_b = 0;
 
-    stacks->a = malloc(sizeof(int) * stacks->size_a);
-    stacks->b = malloc(sizeof(int) * stacks->size_a);
-    if (!stacks->a || !stacks->b)
+    stacks->stack_a = malloc(sizeof(int) * stacks->size_a);
+    stacks->stack_b = malloc(sizeof(int) * stacks->size_a);
+    if (!stacks->stack_a || !stacks->stack_b)
         error_exit(stacks); 
 
     i = -1;
     while (++i < stacks->size_a)
-        stacks->a[i] = ft_atol(args[i], stacks); 
+        stacks->stack_a[i] = ft_atol(args[i], stacks); 
 
     if (argc == 2)
         free_split(args);
